@@ -2,8 +2,9 @@
 workspace:
   id: 7eba12ad-3219-4c75-9d7c-04136366b6ee
 
-# All resources in the `postman/` folder are automatically registered in Local View.
-# Point to additional files outside the `postman/` folder to register them individually. Example:
-#localResources:
-#  collections:
-#    - ../tests/E2E Test Collection/
+localResources:
+  specs:
+    - ../postman/specs/Deskly API/Deskly API.yaml
+resourceNameMappings:
+  specs:
+    - ../postman/specs/Deskly API/Deskly API.yaml: Deskly API
