@@ -1,0 +1,13 @@
+$kind: http-request
+description: ""
+url: http://localhost:4000/bookings/bkg_seed01
+method: GET
+headers:
+  X-API-Key: demo-key
+settings:
+  protocolVersion: auto
+  strictSSL: false
+  followRedirects: true
+  disableCookies: false
+  maxResponseSize: 52428800
+order: 3000
