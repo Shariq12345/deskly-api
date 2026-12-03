@@ -1,0 +1,15 @@
+id: 01a23675-8ab0-7717-ae64-6a6abf894ef1
+version: 1
+name: Deskly Mock
+slug: new-mock-48989
+enableSession: true
+protocol: http
+port: 4500
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+scenarios:
+  - name: default
+    path: ./default.js
+    default: true
